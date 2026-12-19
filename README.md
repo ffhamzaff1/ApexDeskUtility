@@ -28,9 +28,11 @@ Get the Windows installer from the [latest release](https://github.com/ffhamzaff
 
 Read the [User Guide](docs/User-Guide.md) for installation and getting started.
 
-## 🛠 Technology
+## 🛠 Technology stack
 
-C# · .NET · WPF · Windows x64
+![Technology stack: C#, .NET and WPF](docs/technology-stack.svg)
+
+Windows x64
 
 ## 🤝 Feedback
 
